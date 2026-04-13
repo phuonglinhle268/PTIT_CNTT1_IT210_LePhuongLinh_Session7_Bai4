@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Thêm món</h2>
+
+<p style="color:red;">${error}</p>
+
+<form action="/food/add" method="post" enctype="multipart/form-data">
+
+    <input name="name" placeholder="Tên món"><br><br>
+    <input type="number" name="price" placeholder="Giá"><br><br>
+
+    <select name="category">
+        <option>Khai vị</option>
+        <option>Món chính</option>
+        <option>Đồ uống</option>
+    </select><br><br>
+
+    <input type="file" name="image"><br><br>
+
+    <button>Thêm</button>
+</form>
+
+</body>
+</html>
